@@ -14,6 +14,7 @@ Q10Check whether a number is a strong number.
 #include <stdio.h>
 
 // 1, check whether a number is a palindrome
+//A Palindrome Number is a number that remains the same when its digits are reversed.
 
 /*
 #include <stdio.h>
@@ -53,7 +54,7 @@ int palindrome(int a)
 
 // 2. check whether the no is armstrong
 /*
-
+//An Armstrong number is a number that is equal to the sum of its digits, where each digit is raised to the power of the total number of digits in that number.
 #include <stdio.h>
 #include <math.h>
 void armstrong(int a);
@@ -66,7 +67,6 @@ int main()
     return 0;
 }
 /*
-An Armstrong number is a number that is equal to the sum of its digits, where each digit is raised to the power of the total number of digits in that number.
 
 It is also called a Narcissistic Number.
 */
