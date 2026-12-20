@@ -95,7 +95,8 @@ void armstrong(int a)
 
     if (res == sum)
     {
-        printf("%d is an Armstrong number\n", res);
+        printf("%d is an Armstrong number\n", res);	Module Manufacturer ID: Bank 1, Hex 0x2C
+
     }
     else
     {
@@ -150,7 +151,8 @@ int main()
     range_p(n);
 }
 void range_p(int a)
-{
+{	Module Manufacturer ID: Bank 1, Hex 0x2C
+
    int res = a;
   
 
@@ -201,16 +203,173 @@ void factorial(int a)
 
 //6. Find the GCD of two numbers.
 //GCD (Greatest Common Divisor) is the largest positive integer that divides two or more numbers exactly, without leaving a remainder.
-
+/*
 void gcd(int a,int b);
 int main()
 {
     int m,n;
     printf("Enter any Two Number: ");
     scanf("%d %d",&m,&n);
-    gcd(a,b)
+    gcd(m,n);
 }
-void gcd(int a,int b)
+void gcd(int a, int b)
 {
+    int fact_1[50], fact_2[50];
+    int x = 0, y = 0;
 
+    for (int i = 1; i <= a; i++)
+    {
+        if (a % i == 0)
+        {
+            fact_1[x] = i;
+            x++;
+        }
+    }
+
+    for (int i = 1; i <= b; i++)
+    {
+        if (b % i == 0)
+        {
+            fact_2[y] = i;
+            y++;
+        }
+    }
+
+    int greatest = 0;
+
+    for (int i = 0; i < x; i++)
+    {
+        for (int j = 0; j < y; j++)
+        {
+            if (fact_1[i] == fact_2[j])
+            {
+                if (fact_1[i] > greatest)
+                {
+                    greatest = fact_1[i];
+                }
+            }
+        }
+    }
+
+    printf("GCD = %d\n", greatest);
+}
+*/
+
+
+//7. Find the LCM of two numbers.
+//LCM (Least Common Multiple) is the smallest positive number that is exactly divisible by two or more given numbers.
+/*
+void lcm(int a,int b);
+int main()
+{
+int m,n;
+    printf("Enter any Two Number: ");
+    scanf("%d %d",&m,&n);
+    lcm(m,n);
+}
+void lcm(int a,int b)
+{
+    int lcm,res_1,res_2;
+    res_1=a;
+    res_2=b;
+  while (b != 0)
+    {
+        int rem = a % b;
+        a = b;
+        b = rem;
+    }
+    
+    lcm =(res_1*res_2)/a;
+    printf("the lcm of %d and %d is %d \n",res_1,res_2,lcm);
+}
+*/
+
+//8. Generate the Fibonacci series.
+//The Fibonacci series is a sequence of numbers in which each number is the sum of the previous two numbers.
+
+/*
+int main()
+{
+    int n,m;
+    n=0;//first no
+    m=1;//first no
+    int c;//input for the endpoint of the series
+    int sum;
+    printf("Enter any No: ");
+    scanf("%d",&c);
+    
+    for(int i=0;i<=c;i++)
+    {
+        
+
+        sum=n+m;
+        if (sum>c)
+        break;
+        printf("%d and %d sum of the previous two no is %d \n",n,m,sum);
+        n=m;
+        m=sum;
+        
+    }
+
+}
+*/
+
+//9. Check whether a number is a perfect number.
+//A Perfect Number is a positive integer that is equal to the sum of all its proper divisors (positive factors excluding the number itself).
+
+/*
+int main()
+{
+    int n,div,sum =0;
+    int i =1;
+    printf("Enter any No: ");
+    scanf("%d",&n);
+    for(i=1;i<n;i++)
+    {
+        div = n % i;
+
+        if (div == 0)
+        sum = i + sum;
+        
+    }
+ if(sum==n && n>0)
+ {
+    
+    printf("%d is a perfect No. \n",n);
+ }
+ else
+ {
+    printf("%d is not a perfect No \n",n);
+ }
+}
+*/
+
+//10. Check whether a number is a strong number.
+//A Strong Number is a number whose sum of the factorials of its individual digits is equal to the original number.
+int main()
+{
+int n,temp,sum=0,l_digit,fact;
+printf("Enter the No: ");
+scanf("%d",&n);
+temp = n;
+while(n>0)
+{
+    l_digit=n%10;
+    fact = 1;
+    for(int i=1;i<=l_digit;i++)
+    {
+        fact = fact * i;
+        
+    }
+    sum = sum + fact;
+    n=n/10; 
+}
+if(sum==temp)
+{
+    printf("%d is a strong No. \n",temp);
+}
+else
+{
+    printf("%d is not a storng No. \n",temp);
+}
 }
