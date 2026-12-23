@@ -55,6 +55,8 @@ int palindrome(int a)
 // 2. check whether the no is armstrong
 /*
 //An Armstrong number is a number that is equal to the sum of its digits, where each digit is raised to the power of the total number of digits in that number.
+//It is also called a Narcissistic Number.
+
 #include <stdio.h>
 #include <math.h>
 void armstrong(int a);
@@ -68,7 +70,6 @@ int main()
 }
 /*
 
-It is also called a Narcissistic Number.
 */
 /*
 void armstrong(int a)
@@ -106,6 +107,7 @@ void armstrong(int a)
 */
 
 //3.check whether no is a prime
+//a prime number is divisible only by 1 and itself.
 
 /*
 #include <stdio.h>
