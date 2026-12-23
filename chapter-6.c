@@ -193,3 +193,140 @@ int main()
  */
 
  //8. Print a hollow square pattern.
+/*
+ int main()
+ {
+    int n;
+    printf("Enter side for square: ");
+    scanf("%d",&n);
+    //for rows
+    for(int i = 1;i <= n;i++)
+    {
+        //for columns
+        for(int j = 1;j <= n;j++)
+        {
+            //for printing stars and hollow space
+            if(i==1||i==n||j==1||j==n)
+            {
+                printf("* ");
+            }
+            else
+            {
+                printf("  ");
+            }
+        }
+        printf("\n");
+    }
+ }
+*/
+
+//9. Print a number triangle.
+/*
+
+int main()
+{
+    int n;
+    printf("Enter the length of the triangle: ");
+    scanf("%d",&n);
+    //rows
+    for(int i = 1;i <= n;i++)
+    {
+        //space
+        for(int j = 1;j <= n - i;j++)
+        {
+            printf(" ");
+        }
+        
+        {
+            //printing pattern
+            for(int k = 1;k <= i;k++)
+            {
+                //printing numbers
+                printf("%d ",k);
+            }
+            
+        }
+       printf("\n");
+    }
+     
+}
+*/
+
+//10. printf floyds triangle 
+
+/*
+int main()
+{
+    int n;
+    printf("Enter the length of the triangle: ");
+    scanf("%d",&n);
+    int num =1;
+    //rows
+    for(int i = 1;i <= n;i++)
+    {
+        //space
+        for(int j = 1;j <= n - i;j++)
+        {
+            printf(" ");
+        }
+        
+        {
+            //printing pattern
+            for(int k = 1;k <= i;k++)
+            {
+                        printf("%d ",num);
+                        num++;
+                //printing numbers
+            }
+            
+        }
+       printf("\n");
+    }
+}
+*/
+
+//11. print pascals triangle
+int factorial(int num)
+{
+    int fact = 1;
+
+    for(int i = 1; i <= num; i++)
+    {
+        fact = fact * i;
+    }
+
+    return fact;
+}
+
+// Function to calculate combination
+int combination(int n, int r)
+{
+    return factorial(n) / (factorial(r) * factorial(n - r));
+}
+int main()
+{
+    int n;
+    printf("Enter the length of the triangle: ");
+    scanf("%d",&n);
+    
+    //rows
+    for(int i = 0;i <= n;i++)
+    {
+        //space
+        for(int j = 0;j <= n - i-1;j++)
+        {
+            printf(" ");
+        }
+        
+        {
+            //printing pattern
+            for(int j = 0;j <= i;j++)
+            {
+                        printf("%d ", combination(i,j));
+                //printing numbers
+            }
+        }
+       printf("\n");
+    }
+}
+
